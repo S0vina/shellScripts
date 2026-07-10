@@ -11,7 +11,13 @@ show_help() {
 	echo "Exemplos:"
 	echo "	git_sc.sh https://github.com/usuario/repo.git"
 	echo "	git_sc.sh -n https://github.com/usuario/repo.git"
-	echo "adicionar as dicas de comandos depois"
+	echo " "
+	echo "Comandos pertinentes:"
+	echo "	git init - Cria uma pasta .git no diretório atual"
+	echo "	git status - Apresenta a situação atual da branch (arquivos a serem commitados, estado da branch, etc)"
+	echo "	git add - Prepara arquivos modificados, deletados ou movidos para serem commitados"
+	echo "	git commit - Realiza um commit dos arquivos previamentes adicionados"
+	echo " 	git push origin [branch] - Envia as alterações commitadas para o repositorio remoto"
 	exit 0
 }
 
